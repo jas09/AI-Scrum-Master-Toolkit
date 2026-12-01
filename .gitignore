@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+
+# IDE
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Local database
+database/app.db
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Personal LLM-generated reference outputs
+Toolkit_outputs/
