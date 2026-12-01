@@ -235,6 +235,12 @@ This project demonstrates practical application of AI in Scrum Master responsibi
 
 ## Author
 
+Azharulla
+
+Senior QA Engineer | AI Evaluation Engineer
+
+14+ years in Software Quality Engineering and AI Testing
+
 **GitHub:** [@jas09](https://github.com/jas09)
 
 **Repository:** [AI Scrum Master Toolkit](https://github.com/jas09/AI-Scrum-Master-Toolkit)
