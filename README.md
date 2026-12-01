@@ -2,9 +2,7 @@
 
 ## 📺 Project Walkthrough
 
-[![Watch the demo](https://img.youtube.com/vi/jjSAQ_GGGpk/hqdefault.jpg)](https://www.youtube.com/watch?v=jjSAQ_GGGpk)
-
-[Download Demo Video](screenshots/Scrum_ToolKit.mp4)
+<video src="screenshots/Scrum_ToolKit.mp4" controls width="800"></video>
 
 An AI-powered Scrum Master portfolio project that uses a locally hosted Large Language Model (LLM) to support sprint retrospective analysis, identify recurring team impediments, track improvement actions, and evaluate whether those actions produce measurable outcomes.
 
