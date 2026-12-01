@@ -1,5 +1,9 @@
 # AI Scrum Master Toolkit
 
+## 📺 Project Walkthrough
+
+[![Watch the demo](https://img.youtube.com/vi/jjSAQ_GGGpk/hqdefault.jpg)](https://www.youtube.com/watch?v=jjSAQ_GGGpk)
+
 An AI-powered Scrum Master portfolio project that uses a locally hosted Large Language Model (LLM) to support sprint retrospective analysis, identify recurring team impediments, track improvement actions, and evaluate whether those actions produce measurable outcomes.
 
 The goal is to demonstrate how a Scrum Master can use AI responsibly to turn retrospective feedback into evidence-based, trackable improvement.
