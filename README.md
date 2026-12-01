@@ -235,7 +235,7 @@ This project demonstrates practical application of AI in Scrum Master responsibi
 
 ## Author
 
-Azharulla
+Azharulla Mohammed
 
 Senior QA Engineer | AI Evaluation Engineer
 
