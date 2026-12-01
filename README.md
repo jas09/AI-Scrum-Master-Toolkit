@@ -3,7 +3,7 @@
 ## 📺 Project Walkthrough
 
 ## Phase 1 - AI Retrospective Coach
-https://github.com/user-attachments/assets/adb3de60-94a7-462c-a36d-fe7900484c63
+https://github.com/user-attachments/assets/acc7cad3-48e6-49b5-96bc-9c7e6630ef34
 
 An AI-powered Scrum Master portfolio project that uses a locally hosted Large Language Model (LLM) to support sprint retrospective analysis, identify recurring team impediments, track improvement actions, and evaluate whether those actions produce measurable outcomes.
 
