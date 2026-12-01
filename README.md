@@ -1,7 +1,5 @@
 # AI Scrum Master Toolkit
 
-## 📺 Project Walkthrough
-
 ## Phase 1 - AI Retrospective Coach
 https://github.com/user-attachments/assets/acc7cad3-48e6-49b5-96bc-9c7e6630ef34
 
